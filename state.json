@@ -26,8 +26,20 @@
       "status": "out",
       "variants": {}
     },
+    "https://www.marukyu-koyamaen.co.jp/english/shop/products/1145020c1": {
+      "name": "Matcha Obukucha (GOLD)",
+      "source": "stripe-data",
+      "status": "out",
+      "variants": {}
+    },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1151020c1": {
       "name": "Kinrin",
+      "source": "stripe-data",
+      "status": "out",
+      "variants": {}
+    },
+    "https://www.marukyu-koyamaen.co.jp/english/shop/products/1155020c1": {
+      "name": "Matcha Obukucha",
       "source": "stripe-data",
       "status": "out",
       "variants": {}
