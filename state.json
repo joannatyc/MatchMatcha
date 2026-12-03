@@ -34,9 +34,8 @@
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1151020c1": {
       "name": "Kinrin",
-      "source": "stripe-data",
-      "status": "out",
-      "variants": {}
+      "source": "error: HTTPSConnectionPool(host='www.marukyu-koyamaen.co.jp', port=443): Read timed out. (read timeout=30)",
+      "status": "unknown"
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1155020c1": {
       "name": "Matcha Obukucha",
