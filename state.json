@@ -1,4 +1,10 @@
 {
+  "debug": {
+    "has_isInStock": false,
+    "has_stock_word": false,
+    "scripts": [],
+    "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1151020c1"
+  },
   "fail_count": 0,
   "initialized": true,
   "items": {
@@ -28,14 +34,14 @@
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1145020c1": {
       "name": "Matcha Obukucha (GOLD)",
-      "source": "stripe-data",
-      "status": "in",
+      "source": "text",
+      "status": "unknown",
       "variants": {}
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1151020c1": {
       "name": "Kinrin",
-      "source": "stripe-data",
-      "status": "in",
+      "source": "text",
+      "status": "unknown",
       "variants": {}
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1155020c1": {
@@ -76,8 +82,8 @@
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/11b5040c1": {
       "name": "Gabaron Matcha",
-      "source": "stripe-data",
-      "status": "out",
+      "source": "text",
+      "status": "unknown",
       "variants": {}
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1d48020c1": {
@@ -88,20 +94,20 @@
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1dbd020c1": {
       "name": "Matcha for cold water Suzukumo",
-      "source": "stripe-data",
-      "status": "out",
+      "source": "text",
+      "status": "unknown",
       "variants": {}
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1dcd020c1": {
       "name": "Matcha for cold water Awaraku",
-      "source": "stripe-data",
-      "status": "out",
+      "source": "text",
+      "status": "unknown",
       "variants": {}
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1f94020c1": {
       "name": "Low Caffeine Matcha",
-      "source": "stripe-data",
-      "status": "in",
+      "source": "text",
+      "status": "unknown",
       "variants": {}
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1g36020c1": {
