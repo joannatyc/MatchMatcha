@@ -23,7 +23,7 @@
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1141020c1": {
       "name": "Unkaku",
       "source": "stripe-data",
-      "status": "in",
+      "status": "out",
       "variants": {}
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1145020c1": {
@@ -71,7 +71,7 @@
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/11a1040c1": {
       "name": "Aoarashi",
       "source": "stripe-data",
-      "status": "in",
+      "status": "out",
       "variants": {}
     },
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/11b5040c1": {
@@ -107,7 +107,7 @@
     "https://www.marukyu-koyamaen.co.jp/english/shop/products/1g36020c1": {
       "name": "Kiwami Choan",
       "source": "stripe-data",
-      "status": "in",
+      "status": "out",
       "variants": {}
     }
   }
